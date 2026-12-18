@@ -136,7 +136,7 @@
                 :data="formPathList"
                 :props="{ value: 'id', label: 'name', children: 'children' }"
                 value-key="id"
-                :placeholder="t('baseInfo.categoryPlaceholder')"
+                :placeholder="t('baseInfo.formKeyPlaceholder')"
                 check-strictly/>
         </wf-form-item>
         <!-- 自定义扩展点：消费方可注入额外表单项（透出 { form, disabled }） -->

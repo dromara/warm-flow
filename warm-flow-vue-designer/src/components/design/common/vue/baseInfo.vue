@@ -71,7 +71,7 @@
                 :data="formPathList"
                 :props="{ value: 'id', label: 'name', children: 'children' }"
                 value-key="id"
-                :placeholder="t('baseInfo.categoryPlaceholder')"
+                :placeholder="t('baseInfo.formKeyPlaceholder')"
                 check-strictly/>
         </wf-form-item>
       </div>
