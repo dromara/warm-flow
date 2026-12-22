@@ -39,11 +39,9 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.8.1</version>
                 <configuration>
-                    <source>${java17.version}</source>
-                    <target>${java17.version}</target>
-                    <fork>true</fork>
-                    <executable>${java17.path}\javac</executable>
-                    <encoding>${project.build.sourceEncoding}</encoding>
+		    <release>17</release>
+		    <parameters>true</parameters>
+		    <encoding>${project.build.sourceEncoding}</encoding>
                 </configuration>
             </plugin>
             <plugin>
